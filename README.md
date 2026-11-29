@@ -20,7 +20,6 @@ Overstap Utrecht C. · 6 min → 16:21 · sp. 12
 - **Live Update** (Android 16+): vaste melding bovenaan het vergrendelscherm, met een chip in de statusbalk (bijvoorbeeld "Sp. 5" of de aankomsttijd)
 - **Opmaak zoals in de NS-app**: tijd + station, spoornummer in een blokje (rood bij een spoorwijziging) en een gele tijdlijn met overstappunten
 - **Actueel**: elke 30 seconden ververst, met vertraging (+3), spoorwijzigingen en uitval
-- **Drukte**: 👤 rustig, 👤👤 gemiddeld druk of 👤👤👤 druk
 - **Overstappen**: de melding schuift automatisch door naar de volgende rit, met overstaptijd en een ⚠️ bij een krappe overstap
 - **Elk vervoer**: het icoon verandert mee met trein, bus, tram, metro, veerboot of lopen
 - **Looproute**: knop die Google Maps opent met de wandelroute naar je station of halte
