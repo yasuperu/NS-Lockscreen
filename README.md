@@ -6,9 +6,9 @@ Kies een reis in de NS-app, tik op **Delen → "Op vergrendelscherm"**, en je zi
 
 ```
 16:01  Houten · over 28 min                  [ 1 ]
-Sprinter → Den Haag C.
+Sprinter → Den Haag C. · rustig
 Overstap Utrecht C. · 6 min → 16:21 · sp. 12
-━━━━━━━■━━━━━━━━━━━━  (gele tijdlijn)
+◀▬▬ ▬▬ ▬▬ ▬▬ ▬▬ ▬▬   (de trein: 6 bakken, rijdt naar links)
 ```
 
 ## Downloaden
@@ -19,7 +19,8 @@ Overstap Utrecht C. · 6 min → 16:21 · sp. 12
 
 - **Live Update** (Android 16+): vaste melding bovenaan het vergrendelscherm, met spoor en tijd naast de klok in de statusbalk (bijvoorbeeld `5b · 17:20`): vóór vertrek je vertrekspoor, onderweg je overstap of aankomst
 - **Opmaak zoals in de NS-app**: tijd + station, spoornummer in een blokje (rood bij een spoorwijziging) en een gele tijdlijn met overstappunten
-- **Actueel**: elke 30 seconden ververst, met vertraging (+3), spoorwijzigingen en uitval
+- **Actueel**: elke 30 seconden ververst, met vertraging zoals NS het toont (21:43 +2), spoorwijzigingen en uitval
+- **Je trein in beeld**: vóór vertrek en bij een overstap zie je de trein als blokjes (één per bak), met een pijl voor de rijrichting en hoe druk het is
 - **Overstappen**: de melding schuift automatisch door naar de volgende rit, met overstaptijd en een ⚠️ bij een krappe overstap
 - **Elk vervoer**: het icoon verandert mee met trein, bus, tram, metro, veerboot of lopen
 - **Looproute**: knop die Google Maps opent met de wandelroute naar je station of halte
