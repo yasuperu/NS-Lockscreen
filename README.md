@@ -4,18 +4,59 @@ Je NS-reis live op je Android-vergrendelscherm, zodat je niet steeds de NS-app h
 
 Kies een reis in de NS-app, tik op **Delen → "Op vergrendelscherm"**, en je ziet vertrektijd, vertraging, spoor en overstap meteen als **Live Update** op je vergrendelscherm en in de statusbalk.
 
-```
-16:01  Houten · over 28 min                  [ 1 ]
-Sprinter → Den Haag C. · rustig
-Overstap Utrecht C. · 6 min → 16:21 · sp. 12
-◀▬▬ ▬▬ ▬▬ ▬▬ ▬▬ ▬▬   (de trein: 6 bakken, rijdt naar links)
-```
+<p align="center">
+  <img src="screenshots/melding-vertrek.png" width="460" alt="Live Update vóór vertrek: Intercity naar Amsterdam vanaf spoor 7, rustig, trein van 6 bakken">
+</p>
 
 ## Downloaden
 
 👉 **[Download de nieuwste APK](https://github.com/yasuperu/NS-Lockscreen/releases/latest)**
 
-## Functies
+## Zo ziet het eruit
+
+### Vóór vertrek: je trein in beeld
+
+<img src="screenshots/melding-vertrek.png" width="460" alt="Melding vóór vertrek">
+
+Vertrektijd en station bovenaan, je spoor in het blauwe blokje rechts. De balk is je trein: één blokje per bak, en de pijl laat zien welke kant hij op rijdt. Achter de richting staat hoe druk het is.
+
+### Onderweg: aankomst, overstap en vertraging
+
+<img src="screenshots/melding-onderweg.png" width="460" alt="Melding onderweg met 2 minuten vertraging en een overstap">
+
+Vertraging zoals bij NS: **09:16 +2 (09:18)**. Je ziet waar je uitstapt en hoeveel tijd je hebt voor je overstap. De gele balk loopt mee met de rit.
+
+### Spoorwijziging
+
+<img src="screenshots/melding-spoor.png" width="460" alt="Melding met een rood spoorblokje bij een spoorwijziging">
+
+Verandert het spoor, dan wordt het blokje **rood**.
+
+### Overstappen met lopen, ook naar bus of tram
+
+<img src="screenshots/melding-lopen.png" width="460" alt="Melding tijdens het lopen naar een bushalte">
+
+Hoe lang je loopt, hoeveel speling je hebt en welke bus of tram je daarna neemt. Het icoon verandert mee: trein, bus, tram, metro, veerboot of lopen.
+
+### Naast de klok
+
+<img src="screenshots/statusbalk.png" width="300" alt="Statusbalk met spoor 7 en vertrektijd 09:24">
+
+Ook als je telefoon ontgrendeld is, zie je in de statusbalk je **spoor en tijd**: vóór vertrek je vertrekspoor, onderweg je overstap of aankomst.
+
+### De app
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/app-welkom.png" width="240" alt="Welkomstscherm"><br><sub>Welkom</sub></td>
+    <td align="center"><img src="screenshots/app-onboarding.png" width="240" alt="Stap voor stap een NS-key aanvragen"><br><sub>Stap voor stap een gratis key</sub></td>
+    <td align="center"><img src="screenshots/app-hoofdscherm.png" width="240" alt="Hoofdscherm van de app"><br><sub>Overzicht</sub></td>
+  </tr>
+</table>
+
+De app helpt je bij het aanvragen van een gratis NS-key en controleert of hij werkt. Daarna hoef je de app eigenlijk nooit meer te openen: delen vanuit de NS-app is genoeg.
+
+## Alle functies
 
 - **Live Update** (Android 16+): vaste melding bovenaan het vergrendelscherm, met spoor en tijd naast de klok in de statusbalk (bijvoorbeeld `5b · 17:20`): vóór vertrek je vertrekspoor, onderweg je overstap of aankomst
 - **Opmaak zoals in de NS-app**: tijd + station, spoornummer in een blokje (rood bij een spoorwijziging) en een gele tijdlijn met overstappunten
