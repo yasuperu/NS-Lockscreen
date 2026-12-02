@@ -1,79 +1,94 @@
 # NS Lockscreen
 
-Je NS-reis live op je Android-vergrendelscherm, zodat je niet steeds de NS-app hoeft te openen.
-
-Kies een reis in de NS-app, tik op **Delen → "Op vergrendelscherm"**, en je ziet vertrektijd, vertraging, spoor en overstap meteen als **Live Update** op je vergrendelscherm en in de statusbalk.
+Je NS-reis live op je Android-vergrendelscherm. Je ziet je spoor, je tijd en je overstap in één oogopslag, zonder de NS-app te openen.
 
 <p align="center">
-  <img src="screenshots/melding-vertrek.png" width="460" alt="Live Update vóór vertrek: Intercity naar Amsterdam vanaf spoor 7, rustig, trein van 6 bakken">
+  <img src="beelden/hero.gif" width="320" alt="Animatie: een reis van Zwolle naar Terschelling op het vergrendelscherm, met trein, lopen en veerboot">
 </p>
 
-## Downloaden
+<p align="center">
+  👉 <b><a href="https://github.com/yasuperu/NS-Lockscreen/releases/latest">Download de nieuwste APK</a></b>
+</p>
 
-👉 **[Download de nieuwste APK](https://github.com/yasuperu/NS-Lockscreen/releases/latest)**
+Hierboven een reis van Zwolle naar Terschelling: met de Intercity naar Leeuwarden, overstappen op de stoptrein naar Harlingen, lopen naar de boot en de veerboot naar het eiland. De melding schuift bij elke stap vanzelf door.
 
-## Zo ziet het eruit
+> Dit is een onafhankelijke hobby-app en **geen officiële app van NS**.
 
-### Vóór vertrek: je trein in beeld
+## Zo werkt het
 
-<img src="screenshots/melding-vertrek.png" width="460" alt="Melding vóór vertrek">
+### 1. Deel je reis vanuit de NS-app
 
-Vertrektijd en station bovenaan, je spoor in het blauwe blokje rechts. De balk is je trein: één blokje per bak, en de pijl laat zien welke kant hij op rijdt. Achter de richting staat hoe druk het is.
+<img src="beelden/delen.gif" width="320" alt="Animatie: reis delen, 'Op vergrendelscherm' kiezen, de melding verschijnt">
 
-### Onderweg: aankomst, overstap en vertraging
+Plan een reis in de NS-app, tik op **Delen** en kies **Op vergrendelscherm**. De app opent niet: je blijft gewoon in de NS-app en je reis staat meteen op je vergrendelscherm.
 
-<img src="screenshots/melding-onderweg.png" width="460" alt="Melding onderweg met 2 minuten vertraging en een overstap">
+### 2. Vóór vertrek: je spoor en je trein
 
-Vertraging zoals bij NS: **09:16 +2 (09:18)**. Je ziet waar je uitstapt en hoeveel tijd je hebt voor je overstap. De gele balk loopt mee met de rit.
+<img src="beelden/trein.png" width="560" alt="Uitleg van de melding vóór vertrek: spoorblokje, de trein als blokjes en de rijrichting">
 
-### Spoorwijziging
+- **Rechts** staat je vertrekspoor, omlijnd zoals in de NS-app.
+- **De balk is je trein.** Elk blokje is één bak, zodat je ziet hoe lang hij is.
+- **De pijl** wijst naar de voorkant: daar rijdt de trein heen.
+- Achter de richting staat **hoe druk** het is: rustig, vrij druk of druk.
 
-<img src="screenshots/melding-spoor.png" width="460" alt="Melding met een rood spoorblokje bij een spoorwijziging">
+### 3. In de trein: waar je uitstapt én waar je heen moet
 
-Verandert het spoor, dan wordt het blokje **rood**.
+<img src="beelden/overstap.gif" width="560" alt="Animatie: melding in de trein naar Sittard met een klein blokje 3 en een groot blokje 1">
 
-### Overstappen met lopen, ook naar bus of tram
+Moet je overstappen, dan zie je **twee blokjes**:
 
-<img src="screenshots/melding-lopen.png" width="460" alt="Melding tijdens het lopen naar een bushalte">
+- **klein en grijs:** het spoor waar je aankomt
+- **groot en blauw:** het spoor waar je overstapt
 
-Hoe lang je loopt, hoeveel speling je hebt en welke bus of tram je daarna neemt. Het icoon verandert mee: trein, bus, tram, metro, veerboot of lopen.
+Die zie je de hele rit al, niet pas bij aankomst. Ze blijven ook staan tijdens de overstap, zodat je meteen weet van welk naar welk perron je moet. De gele balk loopt mee met de rit. Vertraging staat erbij zoals NS het toont: **09:16 +2 (09:18)**.
 
-### Naast de klok
+### 4. Lopen, bus, tram, metro en boot
 
-<img src="screenshots/statusbalk.png" width="300" alt="Statusbalk met spoor 7 en vertrektijd 09:24">
+<img src="beelden/lopen.gif" width="400" alt="Animatie: lopen naar bushalte B, met het loop-icoon op de balk">
 
-Ook als je telefoon ontgrendeld is, zie je in de statusbalk je **spoor en tijd**: vóór vertrek je vertrekspoor, onderweg je overstap of aankomst.
+Niet alleen de trein: ook **bus, tram, metro, veerboot en lopen** staan erin. Moet je lopen, dan zie je hoeveel minuten, hoeveel speling je hebt en wat je daarna neemt. Het grote blokje toont de **halte waar je heen loopt**. Heeft je volgende rit geen spoor of halte, zoals de veerboot, dan staat daar het icoon van het vervoer.
 
-### De app
+### 5. Spoorwijziging? Dan wordt het blokje rood
+
+<img src="beelden/spoor.gif" width="400" alt="Animatie: in Roermond verandert het spoorblokje van blauw 2 naar rood 3">
+
+Het rood is hetzelfde als bij vertraging in de NS-app, zodat het meteen opvalt.
+
+### 6. Ook naast de klok
+
+<img src="beelden/statusbalk.gif" width="340" alt="Animatie: statusbalk met spoor en tijd, die meeverandert met de reis">
+
+Ook als je telefoon ontgrendeld is, zie je in de statusbalk je **spoor en tijd**: vóór vertrek je vertrekspoor, onderweg je overstap en daarna je aankomst.
+
+## De app
 
 <table>
   <tr>
-    <td align="center"><img src="screenshots/app-welkom.png" width="240" alt="Welkomstscherm"><br><sub>Welkom</sub></td>
-    <td align="center"><img src="screenshots/app-onboarding.png" width="240" alt="Stap voor stap een NS-key aanvragen"><br><sub>Stap voor stap een gratis key</sub></td>
-    <td align="center"><img src="screenshots/app-hoofdscherm.png" width="240" alt="Hoofdscherm van de app"><br><sub>Overzicht</sub></td>
+    <td align="center"><img src="screenshots/app-welkom.png" width="220" alt="Welkomstscherm"><br><sub>Welkom</sub></td>
+    <td align="center"><img src="screenshots/app-onboarding.png" width="220" alt="Stap voor stap een NS-key aanvragen"><br><sub>Stap voor stap een gratis key</sub></td>
+    <td align="center"><img src="screenshots/app-hoofdscherm.png" width="220" alt="Hoofdscherm van de app"><br><sub>Overzicht</sub></td>
   </tr>
 </table>
 
-De app helpt je bij het aanvragen van een gratis NS-key en controleert of hij werkt. Daarna hoef je de app eigenlijk nooit meer te openen: delen vanuit de NS-app is genoeg.
+De app helpt je een gratis NS-key aan te vragen en controleert of hij werkt. Daarna hoef je de app eigenlijk nooit meer te openen: delen vanuit de NS-app is genoeg.
 
 ## Alle functies
 
-- **Live Update** (Android 16+): vaste melding bovenaan het vergrendelscherm, met spoor en tijd naast de klok in de statusbalk (bijvoorbeeld `5b · 17:20`): vóór vertrek je vertrekspoor, onderweg je overstap of aankomst
-- **Opmaak zoals in de NS-app**: tijd + station, spoornummer in een blokje (rood bij een spoorwijziging) en een gele tijdlijn met overstappunten
-- **Actueel**: elke 30 seconden ververst, met vertraging zoals NS het toont (21:43 +2), spoorwijzigingen en uitval
-- **Je trein in beeld**: vóór vertrek en bij een overstap zie je de trein als blokjes (één per bak), met een pijl voor de rijrichting en hoe druk het is
-- **Overstappen**: de melding schuift automatisch door naar de volgende rit, met overstaptijd en een ⚠️ bij een krappe overstap
-- **Elk vervoer**: het icoon verandert mee met trein, bus, tram, metro, veerboot of lopen
+- **Live Update** (Android 16+): vaste melding bovenaan je vergrendelscherm, met spoor en tijd naast de klok
+- **Spoorblokjes zoals in de NS-app**: omlijnd, rood bij een spoorwijziging
+- **Van welk naar welk spoor**: bij een overstap een klein blokje (aankomst) en een groot blokje (vertrek)
+- **Actueel**: elke 30 seconden ververst, met vertraging, spoorwijzigingen en uitval
+- **Je trein in beeld**: lengte, rijrichting en drukte vóór vertrek en bij een overstap
+- **Elk vervoer**: trein, bus, tram, metro, veerboot en lopen
 - **Looproute**: knop die Google Maps opent met de wandelroute naar je station of halte
 - **Ruimt zichzelf op**: verdwijnt 10 minuten na aankomst
-- **Delen in één tik**: de app opent niet; je blijft gewoon in de NS-app
-- **Hulp bij het instellen**: de app leidt je stap voor stap naar een gratis NS-key en controleert of hij werkt
+- **Rustig icoon**: valt niet op tussen je meldingen
 
 ## Installeren
 
-1. **Download de APK** via de link hierboven, op je Android-telefoon.
+1. **Download de APK** via de link bovenaan, op je Android-telefoon.
 2. **Open het bestand.** Vraagt Android of je apps uit deze bron wilt toestaan, zet dat dan aan.
-3. **Open NS Lockscreen.** De app leidt je in een paar stappen naar het NS API-portaal om een gratis key aan te vragen. Ongeveer 3 minuten:
+3. **Open NS Lockscreen.** De app leidt je in een paar stappen naar het NS API-portaal om een gratis key aan te vragen. Dat duurt ongeveer 3 minuten:
    - account maken
    - abonneren op **Ns-App**
    - de **Primary key** kopiëren
@@ -82,17 +97,11 @@ De app helpt je bij het aanvragen van een gratis NS-key en controleert of hij we
 
 Je API-key blijft alleen op je eigen telefoon.
 
-## Gebruik
-
-1. Plan een reis in de NS-app.
-2. Tik op het deel-icoon en kies **NS Lockscreen – Op vergrendelscherm**.
-3. Klaar. Wil je eerder stoppen, tik dan op **Stop** in de melding.
-
 ## Vereisten en beperkingen
 
 - **Android 8 of nieuwer.** Live Updates werken vanaf **Android 16**; op oudere versies krijg je een gewone vaste melding.
 - **Alleen van station naar station.** Reizen van of naar een adres (deur-tot-deur) kunnen niet met een gratis NS-key. Voor het lopen naar het station is er de Looproute-knop.
-- **Geen rode tekst.** Android haalt kleuren uit de tekst van Live Updates. Belangrijke wijzigingen krijgen daarom een ⚠️ en een rood spoorblokje.
+- **Geen gekleurde tekst.** Android haalt kleuren uit de tekst van Live Updates. Belangrijke wijzigingen krijgen daarom een ⚠️ en een rood spoorblokje.
 
 ## Privacy
 
@@ -100,4 +109,4 @@ De app praat alleen met de NS API (voor je reis) en met `ns.nl` (om de gedeelde 
 
 ## Disclaimer
 
-Dit is een persoonlijk hobbyproject en geen officiële app van NS. De app gebruikt de openbare NS API; "NS" is een merk van de Nederlandse Spoorwegen.
+Dit is een persoonlijk hobbyproject en geen officiële app van NS. De app gebruikt de openbare NS API; "NS" is een merk van de Nederlandse Spoorwegen. De afbeeldingen hierboven zijn nagemaakt en tonen een voorbeeldreis.
