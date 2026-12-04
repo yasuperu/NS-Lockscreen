@@ -44,9 +44,9 @@ Die zie je de hele rit al, niet pas bij aankomst. Ze blijven ook staan tijdens d
 
 ### 4. Lopen, bus, tram, metro en boot
 
-<img src="beelden/lopen.gif" width="400" alt="Animatie: lopen naar bushalte B, met het loop-icoon op de balk">
+<img src="beelden/lopen.gif" width="400" alt="Animatie: lopen naar bus 80 bij halte B, met het loop-icoon op de balk">
 
-Niet alleen de trein: ook **bus, tram, metro, veerboot en lopen** staan erin. Moet je lopen, dan zie je hoeveel minuten, hoeveel speling je hebt en wat je daarna neemt. Het grote blokje toont de **halte waar je heen loopt**. Heeft je volgende rit geen spoor of halte, zoals de veerboot, dan staat daar het icoon van het vervoer.
+Niet alleen de trein: ook **bus, tram, metro, veerboot en lopen** staan erin. Moet je lopen, dan zie je hoeveel minuten, hoeveel speling je hebt en wat je daarna neemt. Het grote blokje toont de **halte waar je heen loopt**, met daaronder het **lijnnummer** van je bus, tram of metro. Heeft je volgende rit geen spoor of halte, zoals de veerboot, dan staat daar het icoon van het vervoer.
 
 ### 5. Spoorwijziging? Dan wordt het blokje rood
 
@@ -79,7 +79,7 @@ De app helpt je een gratis NS-key aan te vragen en controleert of hij werkt. Daa
 - **Van welk naar welk spoor**: bij een overstap een klein blokje (aankomst) en een groot blokje (vertrek)
 - **Actueel**: elke 30 seconden ververst, met vertraging, spoorwijzigingen en uitval
 - **Je trein in beeld**: lengte, rijrichting en drukte vóór vertrek en bij een overstap
-- **Elk vervoer**: trein, bus, tram, metro, veerboot en lopen
+- **Elk vervoer**: trein, bus, tram, metro, veerboot en lopen, met halte en lijnnummer
 - **Looproute**: knop die Google Maps opent met de wandelroute naar je station of halte
 - **Ruimt zichzelf op**: verdwijnt 10 minuten na aankomst
 - **Rustig icoon**: valt niet op tussen je meldingen
