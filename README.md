@@ -46,7 +46,7 @@ Die zie je de hele rit al, niet pas bij aankomst. Ze blijven ook staan tijdens d
 
 <img src="beelden/lopen.gif" width="400" alt="Animatie: lopen naar bus 80 bij halte B, met het loop-icoon op de balk">
 
-Niet alleen de trein: ook **bus, tram, metro, veerboot en lopen** staan erin. Moet je lopen, dan zie je hoeveel minuten, hoeveel speling je hebt en wat je daarna neemt. Het grote blokje toont de **halte waar je heen loopt**, met daaronder het **lijnnummer** van je bus, tram of metro. Heeft je volgende rit geen spoor of halte, zoals de veerboot, dan staat daar het icoon van het vervoer.
+Niet alleen de trein: ook **bus, tram, metro, veerboot en lopen** staan erin. Moet je lopen, dan zie je hoeveel minuten, hoeveel speling je hebt en wat je daarna neemt. Het grote blokje toont de **halte waar je heen loopt**. Het **lijnnummer** van je bus, tram of metro staat vetgedrukt in de tekst. Heeft je volgende rit geen spoor of halte, zoals de veerboot, dan staat daar het icoon van het vervoer.
 
 ### 5. Spoorwijziging? Dan wordt het blokje rood
 
